@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:08:39.695892+09:00",
+  "generated_at": "2026-11-29T09:35:35.100975+09:00",
   "events": [
     {
       "date": "2026-11-23",
@@ -65,17 +65,6 @@
       "event_ja": "Prelim GDP Price Index q/q",
       "forecast": "2.3%",
       "previous": "2.3%",
-      "actual": ""
-    },
-    {
-      "date": "2026-11-25",
-      "time_jst": "22:30",
-      "currency": "USD",
-      "impact": "Medium",
-      "event_en": "Unemployment Claims",
-      "event_ja": "新規失業保険申請件数",
-      "forecast": "201K",
-      "previous": "203K",
       "actual": ""
     },
     {
