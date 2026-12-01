@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:40:14.429644+09:00",
+  "generated_at": "2026-12-01T20:07:21.423401+09:00",
   "events": [
     {
       "date": "2026-12-02",
@@ -8,7 +8,7 @@
       "impact": "Medium",
       "event_en": "ISM Manufacturing PMI",
       "event_ja": "ISM製造業景況指数",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5",
       "actual": ""
     },
@@ -19,7 +19,7 @@
       "impact": "Medium",
       "event_en": "JOLTS Job Openings",
       "event_ja": "雇用動態調査(JOLTS)",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M",
       "actual": ""
     },
@@ -52,7 +52,7 @@
       "impact": "High",
       "event_en": "Non-Farm Employment Change",
       "event_ja": "非農業部門雇用者数(NFP)",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K",
       "actual": ""
     },
@@ -74,7 +74,7 @@
       "impact": "Medium",
       "event_en": "Prelim UoM Consumer Sentiment",
       "event_ja": "ミシガン大学消費者信頼感（速報）",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0",
       "actual": ""
     },
@@ -189,12 +189,34 @@
       "actual": ""
     },
     {
+      "date": "2027-02-10",
+      "time_jst": "本引け後",
+      "currency": "SNDK",
+      "impact": "High",
+      "event_en": "SNDK Earnings",
+      "event_ja": "SNDK 決算発表",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
       "date": "2027-02-15",
       "time_jst": "本引け後",
       "currency": "SNDK",
       "impact": "High",
       "event_en": "SNDK Earnings",
       "event_ja": "SNDK 決算発表",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "date": "2027-02-24",
+      "time_jst": "本引け後",
+      "currency": "NVDA",
+      "impact": "High",
+      "event_en": "NVDA Earnings",
+      "event_ja": "NVDA 決算発表",
       "forecast": "",
       "previous": "",
       "actual": ""
