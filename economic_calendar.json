@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:07:21.423401+09:00",
+  "generated_at": "2026-12-02T20:07:54.389802+09:00",
   "events": [
     {
       "date": "2026-12-02",
@@ -52,7 +52,7 @@
       "impact": "High",
       "event_en": "Non-Farm Employment Change",
       "event_ja": "非農業部門雇用者数(NFP)",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K",
       "actual": ""
     },
