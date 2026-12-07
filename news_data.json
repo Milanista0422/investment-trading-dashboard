@@ -1,6 +1,6 @@
 {
-  "date": "20261205",
-  "updated_at": "2026-12-05T22:22:06.794254+09:00",
+  "date": "20261207",
+  "updated_at": "2026-12-07T21:01:28.523086+09:00",
   "tickers": {
     "SOXL": {
       "top_news": [
@@ -62,26 +62,26 @@
       "top_news": [
         {
           "ticker": "QQQ",
-          "headline": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
-          "summary": "決算関連→ 株価への影響は中立",
-          "sentiment": "neutral",
+          "headline": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend — M, STLA, DKS Stocks Drag",
+          "url": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
+          "sentiment": "positive",
+          "impact": "high"
+        },
+        {
+          "ticker": "QQQ",
+          "headline": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
           "impact": "medium"
         },
         {
           "ticker": "QQQ",
-          "headline": "Anthropic stock to join Nasdaq-100 on Dec. 21",
-          "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "low"
-        },
-        {
-          "ticker": "QQQ",
-          "headline": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
-          "url": "https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
+          "headline": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+          "url": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ",
+          "sentiment": "negative",
           "impact": "low"
         }
       ]
@@ -90,26 +90,26 @@
       "top_news": [
         {
           "ticker": "NVDA",
-          "headline": "SCHD vs. VOO: Which One Holds Up Better When the Market Drops?",
-          "url": "https://www.fool.com/investing/2026/12/05/schd-vs-voo-which-one-holds-up-better-when-market-drops/?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
-          "impact": "high"
-        },
-        {
-          "ticker": "NVDA",
-          "headline": "Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years",
-          "url": "https://beincrypto.com/nvidia-first-late-filing-since-2006/?.tsrc=rss",
-          "summary": "予想を下回る・株価急落→ 株価にネガティブ（高インパクト）",
+          "headline": "Nvidia stock target cut at Citi on stricter U.S. export control",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-target-cut-citi-112003267.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
           "sentiment": "negative",
           "impact": "high"
         },
         {
           "ticker": "NVDA",
-          "headline": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
-          "url": "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/?.tsrc=rss",
-          "summary": "決算関連→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
+          "headline": "AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-amd-faces-113703320.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
+        },
+        {
+          "ticker": "NVDA",
+          "headline": "Why Did Robinhood Stock Fall?",
+          "url": "https://www.trefis.com/stock/hood/articles/631864/why-did-robinhood-stock-fall-2/2026-12-07?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
           "impact": "high"
         }
       ]
@@ -118,26 +118,26 @@
       "top_news": [
         {
           "ticker": "TSLA",
-          "headline": "Elon Musk agrees Bitcoin can recover from crash",
-          "url": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
-          "summary": "株価急落→ 株価にネガティブ（高インパクト）",
-          "sentiment": "negative",
-          "impact": "high"
-        },
-        {
-          "ticker": "TSLA",
-          "headline": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
-          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
-          "summary": "訴訟/規制→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
-          "impact": "high"
-        },
-        {
-          "ticker": "TSLA",
-          "headline": "Tesla Stayed Quiet on SpaceX at Its Annual Meeting. Reports Say a Merger Could Come by Christmas",
-          "url": "https://www.tikr.com/blog/tesla-stayed-quiet-on-spacex-at-its-annual-meeting-reports-say-a-merger-could-come-by-christmas?ref=yahoofinance&tlnk=yf-261205-8qvvfmx8&.tsrc=rss",
+          "headline": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+          "url": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
           "summary": "M&A関連→ 株価にポジティブ",
           "sentiment": "positive",
+          "impact": "medium"
+        },
+        {
+          "ticker": "TSLA",
+          "headline": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
+          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-btc-rebound-gary-black-no-intrinsic-value/cN5WT4oR9tQ?.tsrc=rss",
+          "summary": "株価急上昇→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
+        },
+        {
+          "ticker": "TSLA",
+          "headline": "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
+          "url": "https://247wallst.com/personal-finance/social-security/2026/12/06/at-67-hell-buy-one-of-teslas-first-cybercabs-and-let-it-run-rides-while-he-golfs-the-40000-it-nets-him-will-cost-5652-in-social-security-and-medicare-tax-though-he-already-collects-his-chec/?.tsrc=rss",
+          "summary": "訴訟/規制→ 株価にネガティブ",
+          "sentiment": "negative",
           "impact": "medium"
         }
       ]
@@ -146,27 +146,27 @@
       "top_news": [
         {
           "ticker": "AAPL",
-          "headline": "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of",
-          "url": "https://247wallst.com/investing/etf/2026/12/05/the-small-cap-cousin-of-vig-most-dividend-investors-have-never-heard-of/?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
+          "headline": "Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast",
+          "url": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9&.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
-          "impact": "medium"
+          "impact": "high"
         },
         {
           "ticker": "AAPL",
-          "headline": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
-          "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "AAPL",
-          "headline": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
-          "url": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking?.tsrc=rss",
-          "summary": "CEO変更→ 株価への影響は中立（高インパクト）",
+          "headline": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+          "url": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide?ref=yahoofinance&tlnk=yf-261206-wvq3mm9f&.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
           "sentiment": "neutral",
           "impact": "high"
+        },
+        {
+          "ticker": "AAPL",
+          "headline": "Think Apple Had No Business Surpassing Nvidia in Market Cap? Consider This Nvidia-Heavy Vanguard ETF.",
+          "url": "https://www.fool.com/investing/2026/12/06/think-apple-had-no-business-surpassing-nvidia-in-market-cap-consider-this-nvidia-heavy-vanguard-etf/?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
         }
       ]
     },
@@ -174,26 +174,26 @@
       "top_news": [
         {
           "ticker": "MSFT",
-          "headline": "OpenAI's miss exposes the AI trade's concentration problem",
-          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-          "summary": "予想を下回る→ 株価にネガティブ（高インパクト）",
-          "sentiment": "negative",
+          "headline": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+          "url": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide?ref=yahoofinance&tlnk=yf-261206-wvq3mm9f&.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
+          "sentiment": "neutral",
           "impact": "high"
         },
         {
           "ticker": "MSFT",
-          "headline": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
-          "url": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
-          "summary": "訴訟/規制→ 株価にネガティブ",
-          "sentiment": "negative",
+          "headline": "JPMorgan’s Quality ETF Has Beaten QUAL Over 5 Years, and Few Investors Know It Exists",
+          "url": "https://247wallst.com/investing/etf/2026/12/07/jpmorgans-quality-etf-has-beaten-qual-over-5-years-and-few-investors-know-it-exists/?.tsrc=rss",
+          "summary": "予想を上回る→ 株価にポジティブ",
+          "sentiment": "positive",
           "impact": "medium"
         },
         {
           "ticker": "MSFT",
-          "headline": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-          "url": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
-          "summary": "訴訟/規制・提携・契約→ 株価にポジティブ",
-          "sentiment": "positive",
+          "headline": "Satya Nadella Says the Question Is Now “How Much Intelligence the Task Is Worth.” That’s Microsoft’s Hedge on OpenAI",
+          "url": "https://www.tikr.com/blog/satya-nadella-says-the-question-is-now-how-much-intelligence-the-task-is-worth-thats-microsofts-hedge-on-openai?ref=yahoofinance&tlnk=yf-261207-95jxx8qh&.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立",
+          "sentiment": "neutral",
           "impact": "medium"
         }
       ]
@@ -202,25 +202,25 @@
       "top_news": [
         {
           "ticker": "META",
-          "headline": "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html?.tsrc=rss",
+          "headline": "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-meta-charged-eu-over-200604787.html?.tsrc=rss",
           "summary": "ニュース→ 株価への影響は中立（高インパクト）",
           "sentiment": "neutral",
           "impact": "high"
         },
         {
           "ticker": "META",
-          "headline": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-2-11-190925842.html?.tsrc=rss",
-          "summary": "決算関連→ 株価への影響は中立",
+          "headline": "Google “Should Be the Winner” in AI Agents, Says Ex-Twitter CEO Dick Costolo. Meta’s Muse Is Winning Instead",
+          "url": "https://www.tikr.com/blog/google-should-be-the-winner-in-ai-agents-says-ex-twitter-ceo-dick-costolo-metas-muse-is-winning-instead?ref=yahoofinance&tlnk=yf-261207-gh5wrvmx&.tsrc=rss",
+          "summary": "CEO変更→ 株価への影響は中立",
           "sentiment": "neutral",
           "impact": "medium"
         },
         {
           "ticker": "META",
-          "headline": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare",
-          "url": "https://www.thestreet.com/crypto/markets/billionaire-who-sued-zuckerberg-considers-amazon-over-cloudflare?.tsrc=rss",
-          "summary": "訴訟/規制→ 株価への影響は中立",
+          "headline": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+          "url": "https://247wallst.com/investing/2026/12/06/billionaire-louis-bacons-moore-capital-opened-a-206-million-meta-stake-and-raised-its-microsoft-shares-710-9/?.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立",
           "sentiment": "neutral",
           "impact": "medium"
         }
@@ -230,26 +230,26 @@
       "top_news": [
         {
           "ticker": "AMZN",
-          "headline": "OpenAI's miss exposes the AI trade's concentration problem",
-          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-          "summary": "予想を下回る→ 株価にネガティブ（高インパクト）",
+          "headline": "Is CEG Stock's Drop A Chance To Buy?",
+          "url": "https://www.trefis.com/stock/ceg/articles/631792/is-ceg-stock-s-drop-a-chance-to-buy/2026-12-07?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
           "sentiment": "negative",
           "impact": "high"
         },
         {
           "ticker": "AMZN",
-          "headline": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
-          "url": "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/?.tsrc=rss",
-          "summary": "決算関連→ 株価にポジティブ（高インパクト）",
+          "headline": "TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick — Here’s What The Analyst Expects",
+          "url": "https://stocktwits.com/news-articles/markets/equity/td-cowen-names-amzn-stock-its-top-2027-mega-cap-internet-pick-here-s-what-the-analyst-expects/cN5WLtSR9Me?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
           "sentiment": "positive",
-          "impact": "high"
+          "impact": "medium"
         },
         {
           "ticker": "AMZN",
-          "headline": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
-          "url": "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261205-ppv6m24v&.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
+          "headline": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html?.tsrc=rss",
+          "summary": "訴訟/規制→ 株価への影響は中立",
+          "sentiment": "neutral",
           "impact": "medium"
         }
       ]
@@ -258,26 +258,26 @@
       "top_news": [
         {
           "ticker": "GOOGL",
-          "headline": "Michael Saylor Calls the Encryption Scare “Guerrilla Marketing” for Cloudflare. Its Stock Jumped 12% Anyway",
-          "url": "https://www.tikr.com/blog/michael-saylor-calls-the-encryption-scare-guerrilla-marketing-for-cloudflare-its-stock-jumped-12-anyway?ref=yahoofinance&tlnk=yf-261205-fq7q542g&.tsrc=rss",
-          "summary": "株価急上昇→ 株価にポジティブ（高インパクト）",
+          "headline": "Is CEG Stock's Drop A Chance To Buy?",
+          "url": "https://www.trefis.com/stock/ceg/articles/631792/is-ceg-stock-s-drop-a-chance-to-buy/2026-12-07?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
+        },
+        {
+          "ticker": "GOOGL",
+          "headline": "Opinion: Google’s Search Growth Accelerates “Probably in the Middle of Next Year,” Says Mark Mahaney",
+          "url": "https://www.tikr.com/blog/opinion-googles-search-growth-accelerates-probably-in-the-middle-of-next-year-says-mark-mahaney?ref=yahoofinance&tlnk=yf-261207-8m5r9ccr&.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
           "impact": "high"
         },
         {
           "ticker": "GOOGL",
-          "headline": "OpenAI's miss exposes the AI trade's concentration problem",
-          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-          "summary": "予想を下回る→ 株価にネガティブ（高インパクト）",
-          "sentiment": "negative",
-          "impact": "high"
-        },
-        {
-          "ticker": "GOOGL",
-          "headline": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
-          "url": "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261205-ppv6m24v&.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
+          "headline": "Why John Morgan spends $700M a year on advertising his law firm",
+          "url": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html?.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立",
+          "sentiment": "neutral",
           "impact": "medium"
         }
       ]
@@ -294,19 +294,19 @@
         },
         {
           "ticker": "GLD",
-          "headline": "Bank of America picks two metals to beat gold in 2027",
-          "url": "https://www.thestreet.com/investing/bank-of-america-copper-aluminum-beat-gold-2027?.tsrc=rss",
+          "headline": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
+          "url": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/?.tsrc=rss",
           "summary": "予想を上回る→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
         },
         {
           "ticker": "GLD",
-          "headline": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-miners-etf-climbs-16-132500230.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
+          "headline": "Bank of America picks two metals to beat gold in 2027",
+          "url": "https://www.thestreet.com/investing/bank-of-america-copper-aluminum-beat-gold-2027?.tsrc=rss",
+          "summary": "予想を上回る→ 株価にポジティブ",
           "sentiment": "positive",
-          "impact": "low"
+          "impact": "medium"
         }
       ]
     },
@@ -314,25 +314,25 @@
       "top_news": [
         {
           "ticker": "MU",
-          "headline": "Top Research Reports for Micron, Palo Alto Networks & Danaher",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-micron-palo-205600861.html?.tsrc=rss",
+          "headline": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
+          "url": "https://www.fool.com/investing/2026/12/07/micron-ceo-deliver-great-news-investors-should-you-buy-stock-before-dec-9/?.tsrc=rss",
+          "summary": "CEO変更→ 株価への影響は中立（高インパクト）",
+          "sentiment": "neutral",
+          "impact": "high"
+        },
+        {
+          "ticker": "MU",
+          "headline": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing",
+          "url": "https://stocktwits.com/news-articles/markets/equity/bernstein-slashes-micron-rating-sees-limited-upside-from-new-buybacks-price-increases/cN5WfFMR9tU?.tsrc=rss",
           "summary": "ニュース→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
         },
         {
           "ticker": "MU",
-          "headline": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
-          "url": "https://247wallst.com/investing/2026/12/04/a-64-year-old-who-bought-1000-micron-shares-at-234-just-watched-a-report-on-openais-revenue-send-it-down-5-heres-whats-left-of-his-493000-gain/?.tsrc=rss",
-          "summary": "決算関連→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "MU",
-          "headline": "Micron Looks Cheap. Here's What the Low P/E Misses.",
-          "url": "https://www.fool.com/investing/2026/12/04/micron-looks-cheap-here-s-what-the-low-p-e-misses/?.tsrc=rss",
-          "summary": "予想を下回る→ 株価にポジティブ",
+          "headline": "1 Stock-Split Candidate to Buy Before 2027",
+          "url": "https://www.fool.com/investing/2026/12/07/1-stock-split-candidate-to-buy-before-2027/?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
         }
@@ -340,6 +340,14 @@
     },
     "SNDK": {
       "top_news": [
+        {
+          "ticker": "SNDK",
+          "headline": "1 Stock-Split Candidate to Buy Before 2027",
+          "url": "https://www.fool.com/investing/2026/12/07/1-stock-split-candidate-to-buy-before-2027/?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
+        },
         {
           "ticker": "SNDK",
           "headline": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
@@ -350,17 +358,9 @@
         },
         {
           "ticker": "SNDK",
-          "headline": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
-          "url": "https://247wallst.com/investing/2026/12/04/a-64-year-old-who-bought-1000-micron-shares-at-234-just-watched-a-report-on-openais-revenue-send-it-down-5-heres-whats-left-of-his-493000-gain/?.tsrc=rss",
-          "summary": "決算関連→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "SNDK",
-          "headline": "Trump Administration ‘Could Not Clear a Path’ for SK Hynix’s $45 Billion New York Chip Plant, Says NY Governor’s Office. The Stock Is Tumbling 8% Now",
-          "url": "https://247wallst.com/investing/2026/12/04/trump-administration-could-not-clear-a-path-for-sk-hynixs-45-billion-new-york-chip-plant-says-ny-governors-office-the-stock-is-tumbling-8-now/?.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
+          "headline": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
+          "url": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/?.tsrc=rss",
+          "summary": "アナリスト格上げ→ 株価への影響は中立（高インパクト）",
           "sentiment": "neutral",
           "impact": "high"
         }
@@ -386,10 +386,10 @@
         },
         {
           "ticker": "LITE",
-          "headline": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
-          "url": "https://www.tikr.com/blog/marvell-erases-a-6-premarket-drop-as-its-record-quarter-outweighs-doubts-about-the-lumentum-deals-math?ref=yahoofinance&tlnk=yf-261202-2mr42rx4&.tsrc=rss",
-          "summary": "提携・契約→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
+          "headline": "Millennium Added $1B+ to Broadcom While Dalio Cut Marvell Again—Why Hedge Funds Favor Broadcom’s Scale",
+          "url": "https://247wallst.com/investing/2026/12/03/millennium-added-1b-to-broadcom-while-dalio-cut-marvell-again-why-hedge-funds-favor-broadcoms-scale/?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
           "impact": "high"
         }
       ]
@@ -398,26 +398,26 @@
       "top_news": [
         {
           "ticker": "SPCX",
-          "headline": "Only SpaceX Has Permission to Launch 1 Million Satellites -- and Only SpaceX Can",
-          "url": "https://www.fool.com/investing/2026/12/05/spacex-permission-1-million-satellites-only-spacex-can/?.tsrc=rss",
-          "summary": "予想を下回る・新製品/新サービス→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
+          "headline": "Goldman cuts Deutsche Telekom on Starlink threat to T-Mobile cash flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-cuts-deutsche-telekom-starlink-113812436.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
           "impact": "high"
         },
         {
           "ticker": "SPCX",
-          "headline": "Bernstein Sees SpaceX Nearly Doubling as Its First Orbital Data Center Launches in Late 2027. Here’s What It Takes",
-          "url": "https://www.tikr.com/blog/bernstein-sees-spacex-nearly-doubling-as-its-first-orbital-data-center-launches-in-late-2027-heres-what-it-takes?ref=yahoofinance&tlnk=yf-261204-m65rgvch&.tsrc=rss",
-          "summary": "新製品/新サービス→ 株価にポジティブ（高インパクト）",
+          "headline": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+          "url": "https://www.fool.com/investing/2026/12/07/here-s-what-tesla-shares-could-be-worth-after-a-spacex-merger/?.tsrc=rss",
+          "summary": "M&A関連→ 株価にポジティブ",
           "sentiment": "positive",
-          "impact": "high"
+          "impact": "medium"
         },
         {
           "ticker": "SPCX",
-          "headline": "Rocket Lab vs. AST SpaceMobile – Why This Analyst Says Buy One Space Stock, While Hold the Other",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-vs-ast-spacemobile-214455965.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
+          "headline": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
+          "url": "https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/?.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
+          "sentiment": "neutral",
           "impact": "high"
         }
       ]
@@ -426,27 +426,11 @@
       "top_news": [
         {
           "ticker": "1570.T",
-          "headline": "Trump warned of a 1929-style crash. The Dow soared 1,570 points, then plunged. Is your 401(k) ready? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMlRWNFJmSU9PVEw5bFFMTEtRWVBoSUpDWF9Da0tVeUtsN19ZZ29jWHFnM3R5N2J5WW0za3VlLVdBbHREbGV1UE14aENQdTRzTkIxMGppaUhnLXNvbWFLWVNlSlZRQTZ1Wm1YSWsxMjVNbm5tWC1VUVVoS3p6QjhnbFBSUWJfTTI2X3Q1ZF9vTTAwTnRUZXZ5d01R?oc=5",
-          "summary": "株価急落→ 株価にネガティブ",
-          "sentiment": "negative",
-          "impact": "low"
-        },
-        {
-          "ticker": "1570.T",
-          "headline": "Nikkei Leveraged ETF Holds Top Spot, Morning Trading Value on the 18th Rises 27.8% from Previous Day - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10aFRkYXozd1lqSV9sVUpGdkctM2E0aUNhYWtfZmdBbjdGRlVhWkxNUHZFa2hWeFVwc004dkNrdDY2LXBxLXlURDZJcU01WEgySVpuMnVNcWJiX2djVkpkLXF0UmtkdlJLazM0UHhtVWxraFAyREE?oc=5",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "low"
-        },
-        {
-          "ticker": "1570.T",
-          "headline": "1 Potential Stock-Split AI Stock Up 1,570% Since Its IPO to Buy Now, According to Wall Street - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zZUxpR0daTHdjQUFQXzVfYVNNcENpQjd6cFl2WlNKWWtBWGxCbjZoVTRncDluX0RhcHJZRGY0WHlmNndCMFM2VzhVMG9xMUNNMzJVR3ZQaWQyUEdWLV9Ic1JsSmZyaE1RVlpSdTdYTTBoeHZMX3UwTm5pNjE?oc=5",
-          "summary": "ニュース→ 株価への影響は中立",
+          "headline": "本日のニュースなし",
+          "url": "",
+          "summary": "特段の材料なし",
           "sentiment": "neutral",
-          "impact": "medium"
+          "impact": "low"
         }
       ]
     }
