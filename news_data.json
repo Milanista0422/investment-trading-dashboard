@@ -1,9 +1,25 @@
 {
-  "date": "20261210",
-  "updated_at": "2026-12-10T20:07:14.161727+09:00",
+  "date": "20261212",
+  "updated_at": "2026-12-12T12:11:27.896111+09:00",
   "tickers": {
     "SOXL": {
       "top_news": [
+        {
+          "ticker": "SOXL",
+          "headline": "Kash Patel’s Triple-Leveraged Chip ETF Buy Landed On Trump’s Tariff Pause Day, FBI Says He ‘Is Fully Compliant’",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kash-patel-triple-leveraged-chip-120009391.html?.tsrc=rss",
+          "summary": "対中政策・関税→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
+        },
+        {
+          "ticker": "SOXL",
+          "headline": "What is inside the ETF that the FBI Director bet big on?",
+          "url": "https://finance.yahoo.com/markets/options/articles/inside-etf-fbi-director-bet-145241299.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
+        },
         {
           "ticker": "SOXL",
           "headline": "2 Leveraged ETFs Draw Options Traders as Tech Stocks Rebound",
@@ -11,22 +27,6 @@
           "summary": "ニュース→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
-        },
-        {
-          "ticker": "SOXL",
-          "headline": "The Chip Fund That Turned $10,000 Into $364,000 Just Bounced 59% Off the Worst Day in Its History. Here’s What History Says Comes Next",
-          "url": "https://247wallst.com/investing/2026/11/11/the-chip-fund-that-turned-10000-into-364000-just-bounced-59-off-the-worst-day-in-its-history-heres-what-history-says-comes-next/?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "SOXL",
-          "headline": "Eric Balchunas Says Dip Buyers Keep Piling Into an Nvidia Fund Down 47% in a Month",
-          "url": "https://247wallst.com/investing/etf/2026/11/13/eric-balchunas-says-dip-buyers-keep-piling-into-an-nvidia-fund-down-47-in-a-month/?.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
-          "sentiment": "neutral",
-          "impact": "high"
         }
       ]
     },
@@ -62,27 +62,27 @@
       "top_news": [
         {
           "ticker": "QQQ",
-          "headline": "What Is Going On With Applied Materials Stock On Tuesday?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/going-applied-materials-stock-tuesday-114144626.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
+          "headline": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments",
+          "url": "https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/?.tsrc=rss",
+          "summary": "決算関連→ 株価にポジティブ（高インパクト）",
+          "sentiment": "positive",
+          "impact": "high"
+        },
+        {
+          "ticker": "QQQ",
+          "headline": "These Sectors Are Bouncing Back",
+          "url": "https://finance.yahoo.com/m/5a33f28f-b581-3224-9f84-fa39575cb46b/these-sectors-are-bouncing.html?.tsrc=rss",
+          "summary": "訴訟/規制→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
         },
         {
           "ticker": "QQQ",
-          "headline": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
-          "url": "https://247wallst.com/investing/2026/12/09/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell-2/?.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
+          "headline": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
+          "url": "https://www.fool.com/investing/2026/12/11/where-wall-street-analysts-think-qqq-is-headed-next-year/?.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立",
+          "sentiment": "neutral",
           "impact": "medium"
-        },
-        {
-          "ticker": "QQQ",
-          "headline": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-mixed-us-180918769.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
-          "impact": "low"
         }
       ]
     },
@@ -90,27 +90,27 @@
       "top_news": [
         {
           "ticker": "NVDA",
-          "headline": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
-          "url": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
-          "sentiment": "neutral",
+          "headline": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+          "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/?.tsrc=rss",
+          "summary": "決算関連→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
           "impact": "high"
         },
         {
           "ticker": "NVDA",
-          "headline": "Nvidia just put a giant warning label on its own stock",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
-          "impact": "low"
+          "headline": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?.tsrc=rss",
+          "summary": "決算関連・株価急上昇→ 株価にポジティブ（高インパクト）",
+          "sentiment": "positive",
+          "impact": "high"
         },
         {
           "ticker": "NVDA",
-          "headline": "Nvidia Says Jensen Huang Resigned Last Month Over Code of Conduct Violations. He’s Back at a $1 Salary",
-          "url": "https://247wallst.com/investing/2026/12/10/nvidia-says-jensen-huang-resigned-last-month-over-code-of-conduct-violations-hes-back-at-a-1-salary/?.tsrc=rss",
-          "summary": "CEO変更→ 株価への影響は中立",
+          "headline": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+          "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
           "sentiment": "neutral",
-          "impact": "medium"
+          "impact": "high"
         }
       ]
     },
@@ -118,27 +118,27 @@
       "top_news": [
         {
           "ticker": "TSLA",
-          "headline": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
+          "headline": "Why Tesla Bears Were Right Before The Drop",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-bears-were-drop-221044166.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
+        },
+        {
+          "ticker": "TSLA",
+          "headline": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
+          "summary": "新製品/新サービス・M&A関連・株価急上昇→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
           "impact": "high"
         },
         {
           "ticker": "TSLA",
-          "headline": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
-          "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
-          "summary": "M&A関連→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "TSLA",
-          "headline": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-          "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
-          "summary": "提携・契約→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
+          "headline": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-faces-robotaxi-squeeze-200241634.html?.tsrc=rss",
+          "summary": "アナリスト格下げ→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
         }
       ]
     },
@@ -146,24 +146,24 @@
       "top_news": [
         {
           "ticker": "AAPL",
-          "headline": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
+          "headline": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+          "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
           "summary": "ニュース→ 株価への影響は中立（高インパクト）",
           "sentiment": "neutral",
           "impact": "high"
         },
         {
           "ticker": "AAPL",
-          "headline": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
-          "sentiment": "neutral",
-          "impact": "high"
+          "headline": "Apple’s Siri settlement isn’t the only payout closing soon—here are 6 more big ones you might qualify for",
+          "url": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
         },
         {
           "ticker": "AAPL",
-          "headline": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
+          "headline": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+          "url": "https://247wallst.com/investing/2026/12/11/tim-cook-and-seven-insiders-sold-167-5-million-in-apple-stock-amid-growing-industry-fears-cupertino-finally-lost-its-mojo-in-the-ai-race/?.tsrc=rss",
           "summary": "ニュース→ 株価への影響は中立（高インパクト）",
           "sentiment": "neutral",
           "impact": "high"
@@ -174,24 +174,24 @@
       "top_news": [
         {
           "ticker": "MSFT",
-          "headline": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
-          "url": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "MSFT",
-          "headline": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
-          "url": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
-          "summary": "M&A関連→ 株価への影響は中立（高インパクト）",
-          "sentiment": "neutral",
+          "headline": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It’s a Buying Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-pulled-back-high-201730425.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
           "impact": "high"
         },
         {
           "ticker": "MSFT",
-          "headline": "Microsoft Security Shock Puts Check Point Stock In Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
+          "headline": "Cloudflare’s Upgrade Signals More Room to Run for Cybersecurity Stocks",
+          "url": "https://finance.yahoo.com/m/565ee57d-7373-31ad-9322-9df0c8dabfb2/cloudflare%E2%80%99s-upgrade-signals.html?.tsrc=rss",
+          "summary": "アナリスト格上げ・訴訟/規制→ 株価にポジティブ（高インパクト）",
+          "sentiment": "positive",
+          "impact": "high"
+        },
+        {
+          "ticker": "MSFT",
+          "headline": "Bill Gates warns Bitcoin's security is at risk",
+          "url": "https://www.thestreet.com/crypto/markets/bill-gates-warns-bitcoins-security-is-at-risk?.tsrc=rss",
           "summary": "訴訟/規制→ 株価にネガティブ",
           "sentiment": "negative",
           "impact": "medium"
@@ -202,27 +202,27 @@
       "top_news": [
         {
           "ticker": "META",
-          "headline": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
-          "url": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702?.tsrc=rss",
-          "summary": "訴訟/規制→ 株価にネガティブ（高インパクト）",
-          "sentiment": "negative",
-          "impact": "high"
-        },
-        {
-          "ticker": "META",
-          "headline": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
-          "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html?.tsrc=rss",
-          "summary": "決算関連・予想を上回る→ 株価にポジティブ（高インパクト）",
+          "headline": "Martin Marietta Materials (MLM): Post-Acquisition Pullback Presents Strong Value Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/martin-marietta-materials-mlm-post-174859204.html?.tsrc=rss",
+          "summary": "M&A関連→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
           "impact": "high"
         },
         {
           "ticker": "META",
-          "headline": "Bigged Raises $1M Pre-Seed to Bring Quantitative Trading Methods to E-Commerce Social Media Advertising",
-          "url": "https://finance.yahoo.com/media-advertising/articles/bigged-raises-1m-pre-seed-180600132.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
-          "impact": "low"
+          "headline": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+          "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
+          "summary": "予想を上回る→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
+        },
+        {
+          "ticker": "META",
+          "headline": "AWS and Advertising Expansion Drive Amazon’s (AMZN) Long-Term Growth Thesis",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aws-advertising-expansion-drive-amazon-180805328.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
         }
       ]
     },
@@ -230,25 +230,25 @@
       "top_news": [
         {
           "ticker": "AMZN",
-          "headline": "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
-          "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveils-ai-security-031240551.html?.tsrc=rss",
-          "summary": "新製品/新サービス・訴訟/規制→ 株価にポジティブ（高インパクト）",
+          "headline": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+          "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
+          "summary": "予想を上回る→ 株価にポジティブ",
           "sentiment": "positive",
-          "impact": "high"
+          "impact": "medium"
         },
         {
           "ticker": "AMZN",
-          "headline": "Synopsys: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://www.fool.com/earnings/takeaways/2026/12/09/synopsys-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+          "headline": "Anthropic is winning as cracks emerge in the AI boom",
+          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
           "summary": "ニュース→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
         },
         {
           "ticker": "AMZN",
-          "headline": "New York City to Vote on Legislation Restricting Amazon’s Control Over Third-Party Delivery Workers",
-          "url": "https://investorshub.advfn.com/market-news/article/41612/new-york-city-to-vote-on-legislation-restricting-amazons-control-over-third-party-delivery-workers?.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立",
+          "headline": "NFLX Stock Jumps 4%: Netflix Reportedly Wins Streaming Rights For FIFA World Cup For Two Years, Outbidding Fox, Amazon",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nflx-stock-jumps-4-netflix-reportedly-wins-streaming-rights-for-fifa-world-cup-for-two-years-outbidding-fox-amazon/cN58ZGXR9zG?.tsrc=rss",
+          "summary": "株価急上昇→ 株価への影響は中立",
           "sentiment": "neutral",
           "impact": "medium"
         }
@@ -258,27 +258,27 @@
       "top_news": [
         {
           "ticker": "GOOGL",
-          "headline": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224700522.html?.tsrc=rss",
+          "headline": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It’s a Buying Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-pulled-back-high-201730425.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
+        },
+        {
+          "ticker": "GOOGL",
+          "headline": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-faces-robotaxi-squeeze-200241634.html?.tsrc=rss",
+          "summary": "アナリスト格下げ→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
+        },
+        {
+          "ticker": "GOOGL",
+          "headline": "Is Oracle Stock Poised for a Rebound as Q2 Earnings Approach?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-poised-rebound-q2-192300442.html?.tsrc=rss",
           "summary": "決算関連→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
-        },
-        {
-          "ticker": "GOOGL",
-          "headline": "N-able Expands Cove Data Protection to Google Workspace, Simplifying Backup and Recovery",
-          "url": "https://finance.yahoo.com/technology/articles/n-able-expands-cove-data-110000478.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
-        },
-        {
-          "ticker": "GOOGL",
-          "headline": "ZWC Partners' Portfolio Company Gentle Monster Unveils Its First Intelligent Eyewear Collection",
-          "url": "https://finance.yahoo.com/technology/ai/articles/zwc-partners-portfolio-company-gentle-105700653.html?.tsrc=rss",
-          "summary": "新製品/新サービス→ 株価への影響は中立（高インパクト）",
-          "sentiment": "neutral",
-          "impact": "high"
         }
       ]
     },
@@ -302,10 +302,10 @@
         },
         {
           "ticker": "GLD",
-          "headline": "Largest gold ETFs by market cap: fees, returns and key differences",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/largest-gold-etfs-market-cap-151050945.html?.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立",
-          "sentiment": "neutral",
+          "headline": "Karen Finerman Says the Case for Owning Gold May Be Stronger Than Ever Despite a 4% Selloff",
+          "url": "https://247wallst.com/investing/2026/12/11/karen-finerman-says-the-case-for-owning-gold-may-be-stronger-than-ever-despite-a-4-selloff/?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ",
+          "sentiment": "negative",
           "impact": "medium"
         }
       ]
@@ -314,25 +314,25 @@
       "top_news": [
         {
           "ticker": "MU",
-          "headline": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallying-today-top-223843423.html?.tsrc=rss",
-          "summary": "決算関連・株価急上昇→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
+          "headline": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early",
+          "url": "https://www.tikr.com/blog/samsung-reportedly-lifted-q4-dram-contract-prices-about-20-bernsteins-memory-peak-call-looks-early?ref=yahoofinance&tlnk=yf-261211-qrf84c6f&.tsrc=rss",
+          "summary": "決算関連・提携・契約→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
           "impact": "high"
         },
         {
           "ticker": "MU",
-          "headline": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html?.tsrc=rss",
-          "summary": "決算関連・株価急上昇→ 株価にポジティブ",
-          "sentiment": "positive",
-          "impact": "medium"
+          "headline": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+          "url": "https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p&.tsrc=rss",
+          "summary": "アナリスト格下げ・CEO変更→ 株価にネガティブ（高インパクト）",
+          "sentiment": "negative",
+          "impact": "high"
         },
         {
           "ticker": "MU",
-          "headline": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ",
+          "headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+          "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+          "summary": "決算関連→ 株価にポジティブ",
           "sentiment": "positive",
           "impact": "medium"
         }
@@ -342,32 +342,40 @@
       "top_news": [
         {
           "ticker": "SNDK",
-          "headline": "SanDisk Corporation (SNDK) Is Betting on an AI Memory Boom: Could NAND Demand Drive Higher Earnings?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-corporation-sndk-betting-ai-194427911.html?.tsrc=rss",
-          "summary": "決算関連→ 株価にポジティブ（高インパクト）",
+          "headline": "UBS Names ‘3 Top Memory Stocks’ to Buy — and Leaves SanDisk (SNDK) Off the List. Here’s Why",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-names-3-top-memory-125514612.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
           "impact": "high"
         },
         {
           "ticker": "SNDK",
-          "headline": "Sandisk Customers Admit They “Underestimated the Amount of NAND Required for Inference.” So Flash Demand Gets a New Engine",
-          "url": "https://www.tikr.com/blog/sandisk-customers-admit-they-underestimated-the-amount-of-nand-required-for-inference-so-flash-demand-gets-a-new-engine?ref=yahoofinance&tlnk=yf-261209-mr2gqvm5&.tsrc=rss",
-          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
-          "sentiment": "neutral",
-          "impact": "high"
+          "headline": "Barclays’ $288 Target Says Sandisk’s Selloff Went Too Far",
+          "url": "https://www.tikr.com/blog/barclays-288-target-says-sandisks-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261211-pxmc7j9f&.tsrc=rss",
+          "summary": "ニュース→ 株価にポジティブ",
+          "sentiment": "positive",
+          "impact": "medium"
         },
         {
           "ticker": "SNDK",
-          "headline": "214% Upside for Sandisk? JPMorgan Thinks So, and Here’s How",
-          "url": "https://www.tikr.com/blog/214-upside-for-sandisk-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-v68v8pg2&.tsrc=rss",
-          "summary": "ニュース→ 株価にネガティブ",
-          "sentiment": "negative",
-          "impact": "medium"
+          "headline": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100?",
+          "url": "https://247wallst.com/investing/2026/12/11/sandisk-is-down-20-in-a-month-as-trendforce-forecasts-nand-prices-will-start-falling-in-2027-what-will-it-take-to-get-sndk-stock-back-to-100/?.tsrc=rss",
+          "summary": "ニュース→ 株価への影響は中立（高インパクト）",
+          "sentiment": "neutral",
+          "impact": "high"
         }
       ]
     },
     "LITE": {
       "top_news": [
+        {
+          "ticker": "LITE",
+          "headline": "The Combined Company Is “Like $33 Billion” for 2027, Up From $26 Billion Three Months Ago, Says Marvell’s CEO",
+          "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg&.tsrc=rss",
+          "summary": "CEO変更→ 株価にポジティブ（高インパクト）",
+          "sentiment": "positive",
+          "impact": "high"
+        },
         {
           "ticker": "LITE",
           "headline": "Marvell’s CEO: “11 Billion Is the Synergy Number” for 2030 in the Lumentum Deal. Cramer Was Skeptical",
@@ -383,14 +391,6 @@
           "summary": "決算関連・CEO変更・提携・契約→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
           "impact": "high"
-        },
-        {
-          "ticker": "LITE",
-          "headline": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
-          "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-          "summary": "CEO変更・提携・契約→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
-          "impact": "high"
         }
       ]
     },
@@ -398,26 +398,26 @@
       "top_news": [
         {
           "ticker": "SPCX",
-          "headline": "SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus",
-          "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-premarket-space-x-wins-key-approval-for-50-b-arizona-supercomputer-campus/cN5ZUMKR9xc?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
+          "headline": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
+          "summary": "新製品/新サービス・M&A関連・株価急上昇→ 株価にポジティブ（高インパクト）",
           "sentiment": "positive",
           "impact": "high"
         },
         {
           "ticker": "SPCX",
-          "headline": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
-          "summary": "ニュース→ 株価にポジティブ（高インパクト）",
-          "sentiment": "positive",
+          "headline": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
+          "url": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT?.tsrc=rss",
+          "summary": "新製品/新サービス・M&A関連→ 株価への影響は中立（高インパクト）",
+          "sentiment": "neutral",
           "impact": "high"
         },
         {
           "ticker": "SPCX",
-          "headline": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
-          "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
-          "summary": "M&A関連→ 株価にポジティブ",
-          "sentiment": "positive",
+          "headline": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
+          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-debt-233007481.html?.tsrc=rss",
+          "summary": "ニュース→ 株価にネガティブ",
+          "sentiment": "negative",
           "impact": "medium"
         }
       ]
@@ -442,9 +442,9 @@
         },
         {
           "ticker": "1570.T",
-          "headline": "Nikkei Leveraged ETF Tops Trading Value but Falls 22% from Prior Day; Funds Flow into Gold-Linked Products - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aSDFjMXloTXZEbnpOaXFqZEJCVnJ2UktMT0M1eVFNSWVBbnBsVW9aeXFmWmItdldkb1VOQU4wN2NQc1hlNnhrdW5EMkRmN3NGM2xBZGtRQklEOE5MQmJ5NWNudzdfMkhha3l4UGMyRG1vVDJFQmc?oc=5",
-          "summary": "予想を上回る→ 株価への影響は中立",
+          "headline": "Dow surges 1,570 points as investors rotate out of AI and chip stocks - investingLive",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU09fZ3hGdUxNWkVZRWFraTZ4YkFmNTRIUElwR2kySG5aMHduRktGMWlNekNEUndHc3BTQzR6b083WU10UWhkS0tSX0ZfdmV6RzQ3RHlwZGJtUHZJeG5aQUFnUUpIQ3BiWGl4M2RodHdjMDN3WERsVnBlcUE0UEk5OGJVZEtLRWl1bFgzVWdueV9hd0p1ZkZ6UzM0Zzl1NXNnZXd6WXdB?oc=5",
+          "summary": "株価急上昇→ 株価への影響は中立",
           "sentiment": "neutral",
           "impact": "low"
         }
