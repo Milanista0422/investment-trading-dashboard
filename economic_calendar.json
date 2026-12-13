@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-12T12:11:27.896111+09:00",
+  "generated_at": "2026-12-13T21:28:10.227020+09:00",
   "events": [
-    {
-      "date": "2026-12-08",
-      "time_jst": "23:30",
-      "currency": "USD",
-      "impact": "Medium",
-      "event_en": "Treasury Sec Bessent Speaks",
-      "event_ja": "Treasury Sec Bessent Speaks",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
     {
       "date": "2026-12-10",
       "time_jst": "04:00",
@@ -112,6 +101,61 @@
       "actual": ""
     },
     {
+      "date": "2026-12-15",
+      "time_jst": "22:30",
+      "currency": "USD",
+      "impact": "High",
+      "event_en": "Core PPI m/m",
+      "event_ja": "コアPPI",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "actual": ""
+    },
+    {
+      "date": "2026-12-15",
+      "time_jst": "22:30",
+      "currency": "USD",
+      "impact": "High",
+      "event_en": "PPI m/m",
+      "event_ja": "生産者物価指数(PPI)",
+      "forecast": "-0.2%",
+      "previous": "0.3%",
+      "actual": ""
+    },
+    {
+      "date": "2026-12-16",
+      "time_jst": "22:30",
+      "currency": "USD",
+      "impact": "High",
+      "event_en": "Core Retail Sales m/m",
+      "event_ja": "コア小売売上高",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "actual": ""
+    },
+    {
+      "date": "2026-12-16",
+      "time_jst": "22:30",
+      "currency": "USD",
+      "impact": "High",
+      "event_en": "Retail Sales m/m",
+      "event_ja": "小売売上高",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "actual": ""
+    },
+    {
+      "date": "2026-12-17",
+      "time_jst": "22:30",
+      "currency": "USD",
+      "impact": "Medium",
+      "event_en": "Philly Fed Manufacturing Index",
+      "event_ja": "フィラデルフィア連銀製造業景気指数",
+      "forecast": "11.8",
+      "previous": "6.3",
+      "actual": ""
+    },
+    {
       "date": "2026-12-17",
       "time_jst": "本引け後",
       "currency": "MU",
@@ -120,6 +164,28 @@
       "event_ja": "MU 決算発表",
       "forecast": "",
       "previous": "",
+      "actual": ""
+    },
+    {
+      "date": "2026-12-19",
+      "time_jst": "00:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "event_en": "Revised UoM Consumer Sentiment",
+      "event_ja": "ミシガン大学消費者信頼感（改定）",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "actual": ""
+    },
+    {
+      "date": "2026-12-19",
+      "time_jst": "00:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "event_en": "Revised UoM Inflation Expectations",
+      "event_ja": "Revised UoM Inflation Expectations",
+      "forecast": "",
+      "previous": "3.5%",
       "actual": ""
     },
     {
