@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-15T13:34:42.442731+09:00",
+  "generated_at": "2026-12-16T21:55:22.300260+09:00",
   "events": [
-    {
-      "date": "2026-12-12",
-      "time_jst": "04:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "event_en": "FOMC Member Waller Speaks",
-      "event_ja": "FOMC Member Waller Speaks",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
     {
       "date": "2026-12-15",
       "time_jst": "22:30",
