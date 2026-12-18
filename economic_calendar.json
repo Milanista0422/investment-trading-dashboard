@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:15:07.579929+09:00",
+  "generated_at": "2026-12-18T22:21:55.783209+09:00",
   "events": [
     {
       "date": "2026-12-15",
@@ -206,6 +206,17 @@
       "impact": "High",
       "event_en": "NVDA Earnings",
       "event_ja": "NVDA 決算発表",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "date": "2027-03-24",
+      "time_jst": "本引け後",
+      "currency": "MU",
+      "impact": "High",
+      "event_en": "MU Earnings",
+      "event_ja": "MU 決算発表",
       "forecast": "",
       "previous": "",
       "actual": ""
