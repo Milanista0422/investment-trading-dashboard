@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-28T12:12:47.782502+09:00",
+  "generated_at": "2026-12-29T20:07:53.818799+09:00",
   "events": [
+    {
+      "date": "2026-12-28",
+      "time_jst": "23:30",
+      "currency": "USD",
+      "impact": "Medium",
+      "event_en": "President Trump Speaks",
+      "event_ja": "President Trump Speaks",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
     {
       "date": "2026-12-31",
       "time_jst": "04:00",
